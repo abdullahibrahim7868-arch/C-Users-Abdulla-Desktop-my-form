@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admission Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="form-container">
+        <div class="header">
+            <img src="https://i.imgur.com/your-logo.png" alt="Logo" class="logo">
+            <h1>Admission form</h1>
+            <span id="date"></span>
+        </div>
+
+        <div class="form-grid">
+            <div>
+                <div class="form-field">
+                    <label for="name">Name</label>
+                    <input type="text" id="name">
+                </div>
+                <div class="form-field">
+                    <label for="class">Class</label>
+                    <select id="class">
+                        <option value=""></option>
+                        <option value="1st Grade">1st Grade</option>
+                        <option value="2nd Grade">2nd Grade</option>
+                        <option value="3rd Grade">3rd Grade</option>
+                    </select>
+                </div>
+                <div class="form-field">
+                    <label for="age">Age</label>
+                    <input type="text" id="age">
+                </div>
+                <div class="form-field form-field-row">
+                    <label for="enrollment">Enrollment no</label>
+                    <input type="text" id="enrollment">
+                    <button class="btn" id="search-btn">search</button>
+                </div>
+                <div class="form-field">
+                    <label for="dob">Date of birth</label>
+                    <input type="date" id="dob">
+                </div>
+                <div class="form-field">
+                    <label for="photo">photo</label>
+                    <input type="file" id="photo-input" accept="image/*">
+                    <img id="photo-preview" class="photo-box" src="" alt="Student Photo">
+                </div>
+            </div>
+
+            <div>
+                <div class="form-field">
+                    <label for="fees">fees</label>
+                    <input type="text" id="fees">
+                </div>
+                <div class="form-field form-field-row">
+                    <label for="fees-paid">fees paid</label>
+                    <input type="checkbox" id="fees-paid">
+                </div>
+                <div class="form-field">
+                    <label for="tution-fees">tution fees</label>
+                    <input type="text" id="tution-fees">
+                </div>
+                <div class="form-field form-field-row">
+                    <label for="tution-fees-paid">tution fees paid</label>
+                    <input type="checkbox" id="tution-fees-paid">
+                </div>
+                <div class="form-field">
+                    <label for="pan">PAN</label>
+                    <input type="text" id="pan">
+                </div>
+            </div>
+        </div>
+
+        <div class="form-actions">
+            <button class="btn" id="add-record-btn">Add new Record</button>
+            <button class="btn" id="save-btn">Save</button>
+            <button class="btn" id="delete-btn">Delete</button>
+            <button class="btn" id="first-btn">&lt;&lt;</button>
+            <button class="btn" id="prev-btn">&lt;</button>
+            <button class="btn" id="next-btn">&gt;</button>
+            <button class="btn" id="last-btn">&gt;&gt;</button>
+        </div>
+        <div class="form-actions-row-2">
+            <button class="btn" id="unpaid-list-btn">Unpaid Students fee list</button>
+            <button class="btn" id="all-list-btn">All student list</button>
+            <button class="btn" id="class-wise-btn">Student List (class wise)</button>
+        </div>
+        <div class="form-actions-row-3">
+            <button class="btn btn-quit" id="quit-btn">Quit</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+<!-- Reusable popup -->
+<div id="student-list-popup" class="popup">
+  <div class="popup-content">
+    <h2 id="popup-title">All Students List</h2>
+    <table id="student-table">
+      <thead>
+        <tr>
+          <th>Enrollment</th>
+          <th>Name</th>
+          <th>Class</th>
+          <th>Fees</th>
+          <th>Fees Paid</th>
+          <th>Tution Fees</th>
+          <th>Tution Fees Paid</th>
+          <th>PAN</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+    <button id="popup-save-btn">Save All</button>
+    <button id="popup-close-btn">Close</button>
+  </div>
+</div>
+<button id="popup-quit-btn">Quit</button>
+
